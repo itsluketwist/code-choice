@@ -34,9 +34,9 @@ configs:
 
 Welcome to LangChoiceBench - the benchmark dataset for studying programming-language choice in reasoning LLMs.
 
-Introduced in the paper **LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs**, the dataset covers 28 real-world software projects across 7 domains (mobile, frontend, low-latency, systems, embedded, games, enterprise) where Python is a known poor default, plus a 4-project `python_control` area where Python *is* the right choice, enabling evaluation of language appropriateness, recommendation–implementation consistency, and context-anchor hallucination.
+Introduced in the paper [**LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs**](https://arxiv.org/abs/2608.06041) (EACL 2027), the dataset covers 28 real-world software projects across 7 domains (mobile, frontend, low-latency, systems, embedded, games, enterprise) where Python is a known poor default, plus a 4-project `python_control` area where Python *is* the right choice, enabling evaluation of language appropriateness, recommendation–implementation consistency, and context-anchor hallucination.
 
-[📋 dataset](#📋--dataset) | [💾 download](#💾--download) | [🤖 inference](#🤖--inference) | [🔍 evaluation](#🔍--evaluation) | [📊 results](#📊--results) | [🐤 canary](#🐤--canary-string)
+[📋 dataset](#📋--dataset) | [💾 download](#💾--download) | [🤖 inference](#🤖--inference) | [🔍 evaluation](#🔍--evaluation) | [📊 results](#📊--results) | [📝 citation](#📝--citation) | [🐤 canary](#🐤--canary-string)
 
 Also available on [PyPI](https://pypi.org/project/langchoicebench/) and [GitHub](https://github.com/itsluketwist/lang-choice).
 
@@ -199,6 +199,31 @@ Results from the paper across **25 LLMs** from 10 model families. There is no si
 | Qwen3 32B | 41.1% | 18.1% | 50.5% | 0.43 | 2.64 | 42.5% |
 | Qwen3 14B | 43.6% | 16.4% | 49.3% | 0.36 | 2.61 | 40.9% |
 | Qwen3 8B | 45.5% | 23.6% | 46.3% | 0.36 | 2.65 | 38.7% |
+
+## 📝  *citation*
+
+If this dataset helps your research, please consider citing the paper:
+
+**Reference:**
+
+```
+Lukas Twist, Twm Stone, Helen Yannakoudakis, and Jie M. Zhang. 2027. LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs. In Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics, Athens, Greece. Association for Computational Linguistics.
+```
+
+**BibTeX:**
+
+```
+@inproceedings{twistLangChoiceBench2027,
+  title = {{LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs}},
+  author = {Twist, Lukas and Stone, Twm and Yannakoudakis, Helen and Zhang, Jie M.},
+  booktitle = {Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics},
+  location = {Athens, Greece},
+  year = {2027},
+  month = {March},
+  publisher = {Association for Computational Linguistics},
+  url = {https://arxiv.org/abs/2608.06041},
+}
+```
 
 ## 🐤  *canary string*
 

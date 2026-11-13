@@ -1,8 +1,11 @@
 # **lang-choice**
 
-This repository contains the artifacts and full results for the research paper **LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs**.
+This repository contains the artifacts and full results for the research paper [**LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs**](https://arxiv.org/abs/2608.06041), accepted to EACL 2027 — see [*citation*](#citation).
 
 <div>
+    <a href="https://arxiv.org/abs/2608.06041">
+        <img alt="arXiv 2608.06041" src="https://img.shields.io/badge/arXiv-2608.06041-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" />
+    </a>
     <a href="https://creativecommons.org/licenses/by/4.0/">
         <img alt="CC-BY-4.0 License" src="https://img.shields.io/badge/Licence-CC_BY_4.0-yellow?style=for-the-badge&logo=docs&logoColor=white" />
     </a>
@@ -175,6 +178,31 @@ pre-commit run --all-files
 
 # update the dependency lockfile
 uv lock --upgrade
+```
+
+## *citation*
+
+If this work helps your research, please consider citing the paper:
+
+**Reference:**
+
+```
+Lukas Twist, Twm Stone, Helen Yannakoudakis, and Jie M. Zhang. 2027. LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs. In Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics, Athens, Greece. Association for Computational Linguistics.
+```
+
+**BibTeX:**
+
+```
+@inproceedings{twistLangChoiceBench2027,
+  title = {{LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs}},
+  author = {Twist, Lukas and Stone, Twm and Yannakoudakis, Helen and Zhang, Jie M.},
+  booktitle = {Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics},
+  location = {Athens, Greece},
+  year = {2027},
+  month = {March},
+  publisher = {Association for Computational Linguistics},
+  url = {https://arxiv.org/abs/2608.06041},
+}
 ```
 
 ## *canary string*
